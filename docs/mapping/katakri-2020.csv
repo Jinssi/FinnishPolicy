@@ -1,0 +1,43 @@
+ControlID,Group,TitleEn,TitleFi,Bucket,TLApplicability,Mechanism,TargetBuiltinOrField,EffectByTL,Notes
+T-01,T,Management commitment and security policy,Johdon sitoutuminen ja turvallisuuspolitiikka,C,TL IV;TL III;TL II,Attestation,Approved security policy document,n/a,Organizational governance
+T-02,T,Risk management,Riskienhallinta,C,TL IV;TL III;TL II,Attestation,Risk assessment records,n/a,Process control
+T-03,T,Security roles and responsibilities,Turvallisuusroolit ja vastuut,C,TL IV;TL III;TL II,Attestation,RACI and role descriptions,n/a,Process control
+T-04,T,Security in agreements and contracts,Turvallisuus sopimuksissa,C,TL IV;TL III;TL II,Attestation,Contract security clauses,n/a,Process control
+T-05,T,Documentation and security instructions,Dokumentaatio ja turvallisuusohjeet,C,TL IV;TL III;TL II,Attestation,Document register,n/a,Process control
+T-06,T,Asset and classification management,Suojattavan tiedon ja omaisuuden hallinta,B,TL IV;TL III;TL II,Manual,Resource tagging and classification attestation,Manual,Partly evidenced via labeling and tags
+T-07,T,Security incident management process,Turvallisuuspoikkeamien hallintaprosessi,C,TL IV;TL III;TL II,Attestation,Incident process description,n/a,Process control
+T-08,T,Continuity and contingency planning,Jatkuvuus- ja varautumissuunnittelu,C,TL IV;TL III;TL II,Attestation,Continuity plan,n/a,Process control
+T-09,T,Security training and awareness,Turvallisuuskoulutus ja tietoisuus,C,TL IV;TL III;TL II,Attestation,Training register,n/a,Process control
+T-10,T,Security auditing and self assessment,Turvallisuusauditointi ja itsearviointi,C,TL IV;TL III;TL II,Attestation,Audit reports,n/a,Process control
+T-11,T,Personnel security and clearances,Henkilöstön turvallisuus ja turvallisuusselvitykset,C,TL IV;TL III;TL II,Attestation,Clearance records,n/a,Personnel control
+T-12,T,Need to know principle,Tiedonsaantitarveperiaate,B,TL IV;TL III;TL II,Manual,Entra ID access reviews attestation,Manual,Evidence via access reviews
+T-13,T,Access rights management,Käyttöoikeuksien hallinta,B,TL IV;TL III;TL II,Manual,Entra ID and PIM attestation,Manual,Evidence via PIM and access reviews
+F-01,F,Physical security goals and zoning,Fyysisen turvallisuuden tavoitteet ja vyöhykkeet,C,TL IV;TL III;TL II,Attestation,Zoning plan,n/a,Physical control
+F-02,F,Administrative area,Hallinnollinen alue,C,TL IV;TL III;TL II,Attestation,Floor plan and access log,n/a,Physical control
+F-03,F,Secured area,Turva-alue,C,TL III;TL II,Attestation,Floor plan and access log,n/a,Physical control
+F-04,F,Technically secured area,Teknisesti suojattu turva-alue,C,TL II,Attestation,Inspection record,n/a,Physical control
+F-05,F,Structural protection and barriers,Rakenteellinen suojaus ja esteet,C,TL III;TL II,Attestation,Inspection record,n/a,Physical control
+F-06,F,Access control to areas,Kulunvalvonta alueille,C,TL IV;TL III;TL II,Attestation,Access control records,n/a,Physical control
+F-07,F,Intrusion detection and surveillance,Murtoilmaisu ja valvonta,C,TL III;TL II,Attestation,Alarm and camera records,n/a,Physical control
+F-08,F,Physical data and media security,Fyysisen tietoaineiston ja median turvaaminen,C,TL IV;TL III;TL II,Attestation,Media handling records,n/a,Physical and process control
+I-01,I,Secure interconnection and network segregation,Turvallinen yhteenliittäminen ja verkon erottelu,A,TL IV;TL III;TL II,Audit,Microsoft.Network virtualNetworks subnets and NSG,audit at TL IV; deny at TL II,Network segmentation
+I-02,I,Boundary protection and firewalls,Rajapinnan suojaus ja palomuurit,A,TL IV;TL III;TL II,Audit,Microsoft.Network firewall and NSG rules,audit at TL IV; deny at TL II,Perimeter filtering
+I-03,I,Network device hardening,Verkkolaitteiden kovennus,B,TL IV;TL III;TL II,Manual,Azure Machine Configuration hardening baseline,Manual,No single ARM property; attest via Guest Configuration
+I-04,I,Secure remote access,Turvallinen etäkäyttö,A,TL IV;TL III;TL II,Audit,VPN and bastion enforcement,audit at TL IV; deny at TL II,Remote access
+I-05,I,Wireless network security,Langattoman verkon turvallisuus,B,TL IV;TL III;TL II,Manual,Wireless configuration attestation,Manual,Limited Azure visibility
+I-06,I,Encryption of classified data in transit,Luokitellun tiedon salaus siirrossa,A,TL IV;TL III;TL II,Audit,TLS enforcement on services,audit at TL IV; deny at TL II,Transit encryption
+I-07,I,Encryption of classified data at rest,Luokitellun tiedon salaus levossa,A,TL IV;TL III;TL II,Audit,Encryption at rest with CMK,audit at TL IV; deny at TL II,At rest encryption
+I-08,I,Key management,Avaintenhallinta,B,TL IV;TL III;TL II,Manual,Key Vault and rotation attestation,Manual,Key custody attestation
+I-09,I,Identification and authentication,Tunnistaminen ja todentaminen,B,TL IV;TL III;TL II,Manual,Microsoft Entra Conditional Access MFA,Manual,Entra control not observable via ARM policy
+I-10,I,Access control and least privilege,Pääsynhallinta ja vähimmän oikeuden periaate,B,TL IV;TL III;TL II,Manual,Custom owner role audit and Entra access reviews,Manual,Least privilege not cleanly ARM auditable
+I-11,I,Privileged access management,Etuoikeutetun pääsyn hallinta,B,TL IV;TL III;TL II,Manual,PIM attestation,Manual,Privileged access
+I-12,I,Audit logging,Tapahtumien kirjaaminen,A,TL IV;TL III;TL II,Audit,Diagnostic settings enabled,audit at TL IV; deny at TL II,Logging
+I-13,I,Log protection and review,Lokien suojaus ja katselmointi,B,TL IV;TL III;TL II,Manual,Log immutability and review attestation,Manual,Log governance
+I-14,I,Time synchronization,Ajan synkronointi,B,TL IV;TL III;TL II,Manual,Azure Machine Configuration time sync baseline,Manual,In guest setting; attest via Guest Configuration
+I-15,I,Malware protection,Haittaohjelmasuojaus,A,TL IV;TL III;TL II,Audit,Endpoint protection enabled,audit at TL IV; deny at TL II,Anti malware
+I-16,I,Vulnerability and patch management,Haavoittuvuuksien ja päivitysten hallinta,B,TL IV;TL III;TL II,Manual,Microsoft Defender for Cloud vulnerability assessment,Manual,Wire in Defender policies to evaluate live
+I-17,I,System hardening and secure configuration,Järjestelmien kovennus ja turvallinen konfigurointi,B,TL IV;TL III;TL II,Manual,Azure Machine Configuration security baseline,Manual,In guest setting; attest via Guest Configuration
+I-18,I,Backup and recovery,Varmuuskopiointi ja palautus,B,TL IV;TL III;TL II,Manual,Backup configuration attestation,Manual,Recoverability
+I-19,I,Security monitoring and detection,Turvallisuusvalvonta ja havaitseminen,B,TL IV;TL III;TL II,Manual,Defender and Sentinel attestation,Manual,Detection coverage
+I-20,I,Secure software development and change management,Turvallinen ohjelmistokehitys ja muutostenhallinta,B,TL IV;TL III;TL II,Manual,SDLC and change attestation,Manual,Process and technical
+I-21,I,Secure disposal of electronic classified information,Sähköisen luokitellun tiedon turvallinen hävittäminen,B,TL IV;TL III;TL II,Manual,Secure deletion attestation,Manual,Disposal evidence

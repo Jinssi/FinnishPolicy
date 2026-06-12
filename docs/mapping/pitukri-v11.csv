@@ -1,0 +1,42 @@
+ControlID,Group,TitleEn,TitleFi,Bucket,TLApplicability,ServiceScope,Mechanism,TargetBuiltinOrField,EffectByTL,Notes
+EE-01,EE,Cloud service prerequisites and risk basis,Pilvipalvelun edellytykset ja riskiperusta,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Risk and prerequisite assessment,n/a,Process control
+EE-02,EE,Data classification and applicable requirements,Tietojen luokittelu ja sovellettavat vaatimukset,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Classification decision record,n/a,Process control
+TJ-01,TJ,Security management system,Turvallisuuden hallintajärjestelmä,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Management system documentation,n/a,Governance
+TJ-02,TJ,Risk management,Riskienhallinta,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Risk register,n/a,Process control
+TJ-03,TJ,Roles and responsibilities,Roolit ja vastuut,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Role descriptions,n/a,Process control
+TJ-04,TJ,Asset management and classification,Suojattavan omaisuuden hallinta ja luokittelu,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Resource inventory and tagging attestation,Manual,Partly evidenced via tags
+TJ-05,TJ,Supplier and subcontractor management,Toimittajien ja alihankkijoiden hallinta,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Supplier assurance records,n/a,Process control
+TJ-06,TJ,Security in agreements,Turvallisuus sopimuksissa,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Contract security clauses,n/a,Process control
+TJ-07,TJ,Documentation,Dokumentaatio,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Document register,n/a,Process control
+TJ-08,TJ,Compliance and auditing,Vaatimustenmukaisuus ja auditointi,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Audit and certification records,n/a,Process control
+HT-01,HT,Personnel reliability and background checks,Henkilöstön luotettavuus ja taustaselvitykset,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Background check records,n/a,Personnel control
+HT-02,HT,Non disclosure and confidentiality commitments,Salassapito- ja vaitiolositoumukset,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Signed NDA records,n/a,Personnel control
+HT-03,HT,Security training and awareness,Turvallisuuskoulutus ja tietoisuus,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Training register,n/a,Personnel control
+HT-04,HT,Joiners movers and leavers process,Tulo-, siirto- ja lähtöprosessi,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Onboarding and offboarding records,n/a,Personnel control
+HT-05,HT,Roles requiring special trust,Erityistä luottamusta vaativat tehtävät,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Role trust assessment,n/a,Personnel control
+FT-01,FT,Physical security of data centers,Konesalien fyysinen turvallisuus,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Data center certification,n/a,Physical control
+FT-02,FT,Physical access control,Fyysinen kulunvalvonta,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Access control records,n/a,Physical control
+FT-03,FT,Protection against environmental threats,Suojaus ympäristöuhilta,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Environmental controls record,n/a,Physical control
+FT-04,FT,Supporting utilities and power,Tukijärjestelmät ja sähkönsyöttö,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Power and cooling records,n/a,Physical control
+FT-05,FT,Secure handling of physical media,Fyysisen median turvallinen käsittely,C,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Attestation,Media handling records,n/a,Physical control
+TT-01,TT,Network security architecture and segregation,Verkon turvallisuusarkkitehtuuri ja erottelu,A,TL IV;TL III;TL II,IaaS;PaaS,Audit,Microsoft.Network virtualNetworks and NSG,audit at TL IV; deny at TL II,Network segmentation
+TT-02,TT,Boundary protection and traffic filtering,Rajapinnan suojaus ja liikenteen suodatus,A,TL IV;TL III;TL II,IaaS;PaaS,Audit,Firewall and NSG rules,audit at TL IV; deny at TL II,Perimeter filtering
+IP-01,IP,Identification and authentication,Tunnistaminen ja todentaminen,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Microsoft Entra Conditional Access MFA,Manual,Entra control not observable via ARM policy
+IP-02,IP,Access control and least privilege,Pääsynhallinta ja vähimmän oikeuden periaate,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Custom owner role audit and Entra access reviews,Manual,Least privilege not cleanly ARM auditable
+IP-03,IP,Privileged access management,Etuoikeutetun pääsyn hallinta,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,PIM attestation,Manual,Privileged access
+JT-01,JT,Secure configuration and hardening,Turvallinen konfigurointi ja kovennus,B,TL IV;TL III;TL II,IaaS;PaaS,Manual,Azure Machine Configuration security baseline,Manual,In guest setting; attest via Guest Configuration
+JT-02,JT,Malware protection,Haittaohjelmasuojaus,A,TL IV;TL III;TL II,IaaS;PaaS,Audit,Endpoint protection enabled,audit at TL IV; deny at TL II,Anti malware
+JT-03,JT,Vulnerability and patch management,Haavoittuvuuksien ja päivitysten hallinta,B,TL IV;TL III;TL II,IaaS;PaaS,Manual,Microsoft Defender for Cloud vulnerability assessment,Manual,Wire in Defender policies to evaluate live
+JT-04,JT,System monitoring,Järjestelmien valvonta,B,TL IV;TL III;TL II,IaaS;PaaS,Manual,Monitoring coverage attestation,Manual,Detection coverage
+JT-05,JT,Backup and recovery,Varmuuskopiointi ja palautus,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Backup configuration attestation,Manual,Recoverability
+SA-01,SA,Encryption in transit,Salaus siirrossa,A,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Audit,TLS enforcement on services,audit at TL IV; deny at TL II,Transit encryption
+SA-02,SA,Encryption at rest,Salaus levossa,A,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Audit,Encryption at rest with CMK,audit at TL IV; deny at TL II,At rest encryption
+SA-03,SA,Key management,Avaintenhallinta,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Key Vault and rotation attestation,Manual,Key custody attestation
+KT-01,KT,Audit logging,Tapahtumien kirjaaminen,A,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Audit,Diagnostic settings enabled,audit at TL IV; deny at TL II,Logging
+KT-02,KT,Log management and review,Lokien hallinta ja katselmointi,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Log retention and review attestation,Manual,Log governance
+KT-03,KT,Change management,Muutostenhallinta,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Change process attestation,Manual,Process and technical
+KT-04,KT,Capacity and availability management,Kapasiteetin ja saatavuuden hallinta,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Capacity and SLA attestation,Manual,Availability
+SI-01,SI,Incident detection and response,Poikkeamien havaitseminen ja reagointi,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Incident response attestation,Manual,Detection and response
+SI-02,SI,Incident reporting and forensics,Poikkeamien raportointi ja forensiikka,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Reporting and forensics attestation,Manual,Reporting obligations
+MH-01,MH,Secure data deletion on decommissioning,Tietojen turvallinen poisto käytöstä poistettaessa,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Secure deletion attestation,Manual,Disposal evidence
+MH-02,MH,Return or destruction of assets and media,Omaisuuden ja median palautus tai tuhoaminen,B,TL IV;TL III;TL II,IaaS;PaaS;SaaS,Manual,Asset return and destruction attestation,Manual,Disposal evidence

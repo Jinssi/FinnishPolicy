@@ -1,0 +1,12 @@
+# Source framework documents (not redistributed)
+Katakri.pdf
+Pitukri.pdf
+*.pdf
+
+# Bicep build output
+main.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
