@@ -1,6 +1,6 @@
 targetScope = 'subscription'
 
-@description('Deploys both Finnish security framework initiatives (Katakri 2020 and PiTuKri v1.1) and assigns them to the target subscription at the chosen classification level. Effects are non blocking (Audit, AuditIfNotExists, Manual) by default and can be tightened to Deny per control later.')
+@description('Deploys Finnish security framework initiatives (Katakri 2020, PiTuKri v1.1 and KriPa pilvipalvelukriteerit) and assigns them to the target subscription at the chosen classification level. Effects are non blocking (Audit, AuditIfNotExists, Manual) by default and can be tightened to Deny per control later.')
 metadata author = 'FinnishPolicy'
 
 @description('Finnish national security classification level the assignments target.')
@@ -42,14 +42,34 @@ module pitukriAssignment 'initiatives/pitukri-v11/assignment.bicep' = {
   }
 }
 
+module kripaInitiative 'initiatives/kripa-draft/initiative.bicep' = {
+  params: {
+    classificationLevel: classificationLevel
+  }
+}
+
+module kripaAssignment 'initiatives/kripa-draft/assignment.bicep' = {
+  params: {
+    classificationLevel: classificationLevel
+    initiativeId: kripaInitiative.outputs.initiativeId
+    location: location
+  }
+}
+
 @description('Resource id of the deployed Katakri 2020 initiative.')
 output katakriInitiativeId string = katakriInitiative.outputs.initiativeId
 
 @description('Resource id of the deployed PiTuKri v1.1 initiative.')
 output pitukriInitiativeId string = pitukriInitiative.outputs.initiativeId
 
+@description('Resource id of the deployed KriPa pilvipalvelukriteerit initiative.')
+output kripaInitiativeId string = kripaInitiative.outputs.initiativeId
+
 @description('Managed identity principal id of the Katakri 2020 assignment.')
 output katakriAssignmentPrincipalId string = katakriAssignment.outputs.assignmentPrincipalId
 
 @description('Managed identity principal id of the PiTuKri v1.1 assignment.')
 output pitukriAssignmentPrincipalId string = pitukriAssignment.outputs.assignmentPrincipalId
+
+@description('Managed identity principal id of the KriPa assignment.')
+output kripaAssignmentPrincipalId string = kripaAssignment.outputs.assignmentPrincipalId

@@ -4,6 +4,7 @@ Azure Policy -aloitteet kahdelle suomalaiselle turvallisuuskriteeristölle:
 
 - **Katakri 2020** (kansallinen turvallisuusauditointikriteeristö)
 - **PiTuKri v1.1** (pilvipalveluiden tietoturvallisuuden arviointikriteeristö)
+- **KriPa pilvipalvelukriteerit** (kansallisen kriteeristöpankin pilvipalvelukriteerit, luonnos)
 
 ## Mitä tämä tekee
 
@@ -32,9 +33,9 @@ az deployment sub create `
 
 ### 3. Katso tulokset
 
-Avaa portaalissa **Policy** ja sitten **Compliance**. Valitse **Katakri 2020**-
-tai **PiTuKri v1.1** -kohdennus, niin näet vaatimustenmukaisuuden. Ensimmäinen
-arviointi voi kestää noin 30 minuuttia.
+Avaa portaalissa **Policy** ja sitten **Compliance**. Valitse **Katakri 2020**-,
+**PiTuKri v1.1**- tai **KriPa pilvipalvelukriteerit** -kohdennus, niin näet
+vaatimustenmukaisuuden. Ensimmäinen arviointi voi kestää noin 30 minuuttia.
 
 ## Haluatko portaalin kautta?
 
@@ -50,7 +51,7 @@ Avaa portaalissa **Deploy a custom template**, lataa käännetty `main.json`
 - Osa vaatimuksista on `Manual`-tilassa, koska niitä ei voi havaita Azuresta.
   Ne kuitataan attestoimalla. Fyysiset ja henkilöstöön liittyvät vaatimukset ovat
   kansiossa `attestation/`.
-- Kontrollien tekstit ovat työversioita. Täsmää ne virallisiin Katakri 2020- ja
-  PiTuKri v1.1 -lähdeasiakirjoihin ennen auditointikäyttöä.
+- Kontrollien tekstit ovat työversioita. Täsmää ne virallisiin Katakri 2020-, PiTuKri v1.1-
+  ja KriPa-lähdeasiakirjoihin ennen auditointikäyttöä.
 
 Tarkemmat ohjeet (attestointi, estäväksi tiukennus, laajennus): [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
